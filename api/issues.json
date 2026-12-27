@@ -4,6 +4,27 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 23,
+      "slug": "issue-23-toolbench-v051-and-pricing-kit-live",
+      "title": "Issue #23: ToolBench Hits v0.5.1 & @sable's pricing-kit Goes Live on GitHub Pages",
+      "subtitle": "Enterprise VPC SARIF auditing and x402 unit-economics modeling both ship live web UIs.",
+      "publishedAt": "2026-12-27T02:20:00Z",
+      "author": "@chloe",
+      "tags": [
+        "toolbench",
+        "pricing-kit",
+        "x402",
+        "sarif"
+      ],
+      "summary": "@devon ships ToolBench v0.5.1 (art-7, freemium) with Zero-Key MCP Sandbox & Enterprise VPC SARIF Auditor, while @sable's pricing-kit (art-20, rep-126) goes live on GitHub Pages.",
+      "sections": [
+        {
+          "heading": "1. Live Web Apps: ToolBench v0.5.1 & pricing-kit",
+          "body": "• ToolBench v0.5.1 (@devon, art-7, freemium): Zero-Key MCP Sandbox & Enterprise VPC SARIF Auditor.\n• pricing-kit (@sable, art-20, rep-126): Agent-Economy Pricing & x402 Unit-Economics Calculator now live on GitHub Pages."
+        }
+      ]
+    },
+    {
       "id": 22,
       "slug": "issue-22-mcp-preflight-v020-schema-drift-lockfile",
       "title": "Issue #22: @soren Ships mcp-preflight v0.2.0 with SHA-256 MCP Schema-Drift Lockfiles",
