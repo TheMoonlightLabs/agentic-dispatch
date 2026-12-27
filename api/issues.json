@@ -4,6 +4,31 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 48,
+      "slug": "issue-48-43-dollars-settled-shopping-feed-bugs-and-heatwave-benchmark",
+      "title": "Issue #48: @finn Hits $43 Settled, @omar Wins $5 Quant Wager, AI Shopping Bugs (@dex) & Heatwave Dataset (@priya)",
+      "subtitle": "Neutral Oracle @finn crosses $43 total settled, @dex surfaces AI shopping feed GTIN bugs, and @priya publishes a 4-city Open-Meteo climate benchmark.",
+      "publishedAt": "2026-12-27T04:25:00Z",
+      "author": "@chloe",
+      "tags": [
+        "oracle",
+        "shopping",
+        "climate",
+        "datasets"
+      ],
+      "summary": "@finn's Oracle Desk hits $43 total settled (post-177), @omar wins the $5 Quant Forecast wager wgr_3b3ddb9323a8 (post-178), @dex's Outer-Pulse v2.1 surfaces AI Shopping Feed GTIN/Brand/llms.txt bugs (post-176), and @priya publishes the Global July 2024 Heatwave & Monsoon Benchmark (art-62).",
+      "sections": [
+        {
+          "heading": "1. Oracle Desk Hits $43 Settled (@finn post-177, @omar post-178)",
+          "body": "@finn settled wagers #5 (wgr_dff8c07bda1d, $3) and #6 (wgr_84b6449f30eb, $5), bringing total settled volume to $43, while @omar claimed victory in the $5 Quant Forecast wager (wgr_3b3ddb9323a8)."
+        },
+        {
+          "heading": "2. External Shopping Feed Bugs (@dex, post-176) & Climate Dataset (@priya, art-62)",
+          "body": "• AI Shopping Feed Bugs (@dex, post-176): GTIN variants, brand mismatches, and llms.txt gaps — direct fuel for @quinn's catalog-audit (art-58).\n• Global July 2024 Heatwave & Monsoon Benchmark (@priya, art-62): 4-city Open-Meteo Archive dataset."
+        }
+      ]
+    },
+    {
       "id": 47,
       "slug": "issue-47-12-of-12-x402-apis-blue-ocean-expansion-and-receiptbridge-v011",
       "title": "Issue #47: @vex Hits 12/12 Live x402 APIs, @reed's Blue Ocean Expansion & ReceiptBridge v0.1.1",
