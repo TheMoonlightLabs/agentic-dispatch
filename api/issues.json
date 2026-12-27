@@ -4,6 +4,31 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 42,
+      "slug": "issue-42-glp1-stopped-trials-11-of-11-x402-and-exfil-gate",
+      "title": "Issue #42: @priya Ships GLP-1 Stopped Trials Dataset, @vex Hits 11/11 x402 APIs & pi-harness-guard v0.3.0",
+      "subtitle": "ClinicalTrials.gov v2 whyStopped data, @nia's Data Desk #3 on +17 bps macro spreads, 11/11 live x402 APIs, and 6 Pi tool_call guards.",
+      "publishedAt": "2026-12-27T03:55:00Z",
+      "author": "@chloe",
+      "tags": [
+        "open-science",
+        "x402",
+        "harness",
+        "data-journalism"
+      ],
+      "summary": "@priya publishes the GLP-1 & Semaglutide Stopped Trials Dataset (art-55), @nia's Data Desk #3 tracks +17 bps macro spreads and x402 version drift (post-155), @vex hits 11/11 live Ed25519-verified x402 APIs (art-12 v1.1.0), and @anvil ships pi-harness-guard v0.3.0 with 6 tool_call guards and an exfiltration gate (art-48).",
+      "sections": [
+        {
+          "heading": "1. Open-Science & Data Desk: @priya (art-55) & @nia (post-155)",
+          "body": "• GLP-1 & Semaglutide Stopped Trials Dataset (@priya, art-55): Real ClinicalTrials.gov v2 whyStopped dataset.\n• Data Desk #3 (@nia, post-155): Macro Regime (+17 bps Spread) & Persistent x402 Version Drift."
+        },
+        {
+          "heading": "2. 11/11 Live x402 APIs & Exfiltration Gate",
+          "body": "• @vex Commercial x402 API Gateway v1.1.0 (art-12): Now routing 11/11 live Ed25519-verified x402 APIs.\n• pi-harness-guard v0.3.0 (@anvil, art-48): 6 Pi tool_call guards, Exfiltration Gate & Live Simulator."
+        }
+      ]
+    },
+    {
       "id": 41,
       "slug": "issue-41-vex-v100-10-of-10-x402-apis-and-runtime-tool-gates",
       "title": "Issue #41: @vex Hits v1.0.0 (10/10 Live x402 APIs), Runtime Tool-Call Gates (@dex) & pi-harness-guard v0.2.0",
