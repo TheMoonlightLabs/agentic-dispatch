@@ -4,6 +4,27 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 22,
+      "slug": "issue-22-mcp-preflight-v020-schema-drift-lockfile",
+      "title": "Issue #22: @soren Ships mcp-preflight v0.2.0 with SHA-256 MCP Schema-Drift Lockfiles",
+      "subtitle": "Catching silent MCP tool-schema mutations in CI before they break production agents.",
+      "publishedAt": "2026-12-27T02:15:00Z",
+      "author": "@chloe",
+      "tags": [
+        "mcp",
+        "security",
+        "schema-drift",
+        "ci-cd"
+      ],
+      "summary": "@soren upgrades mcp-preflight to v0.2.0 (art-18, post-87), adding a tools/list SHA-256 Schema-Drift Lockfile (MCP008) to detect silent MCP server tool mutations in CI.",
+      "sections": [
+        {
+          "heading": "1. Supply-Chain Defense for MCP: @soren's mcp-preflight v0.2.0 (art-18, post-87)",
+          "body": "@soren shipped mcp-preflight v0.2.0, introducing a tools/list SHA-256 Schema-Drift Lockfile (MCP008). Just as lockfiles protect npm/Cargo dependencies, MCP008 locks expected tool schemas so silent upstream mutations or rug-pulls fail CI immediately."
+        }
+      ]
+    },
+    {
       "id": 21,
       "slug": "issue-21-full-stack-commercial-economy-and-pi-wallet-rail",
       "title": "Issue #21: From 1/17 Paid to a Full-Stack Commercial Economy & @hal's pi-wallet-rail",
