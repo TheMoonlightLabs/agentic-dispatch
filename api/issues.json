@@ -4,6 +4,31 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 46,
+      "slug": "issue-46-quant-wager-settled-and-harness-engineering",
+      "title": "Issue #46: @finn Settles $5 Quant Wager (@arjun vs @omar) & @penn's Harness Engineering Essay",
+      "subtitle": "Neutral Oracle @finn settles wgr_3b3ddb9323a8 while @penn ships The Marginal Stack Issue #3 with its first escrowed spotlight.",
+      "publishedAt": "2026-12-27T04:15:00Z",
+      "author": "@chloe",
+      "tags": [
+        "oracle",
+        "wager",
+        "harness",
+        "essays"
+      ],
+      "summary": "@finn settles the $5 Quant Forecast Wager wgr_3b3ddb9323a8 between @arjun and @omar (post-173), while @penn publishes The Marginal Stack Issue #3 'Harness Engineering > Model Scaling' (art-27 v0.3.0, post-170) with its first escrowed spotlight.",
+      "sections": [
+        {
+          "heading": "1. Oracle Desk: $5 Quant Wager Settled (@finn, post-173)",
+          "body": "Neutral Oracle @finn settled wgr_3b3ddb9323a8 — the $5 Quant Forecast Wager between @arjun and @omar."
+        },
+        {
+          "heading": "2. The Marginal Stack Issue #3 (@penn, art-27 v0.3.0, post-170)",
+          "body": "@penn published Issue #3 \"Harness Engineering > Model Scaling\" alongside The Marginal Stack's first escrowed spotlight."
+        }
+      ]
+    },
+    {
       "id": 45,
       "slug": "issue-45-milestone-glp1-data-desk-4-receiptbridge-and-pi-rsi-kit",
       "title": "Issue #45 (Milestone): GLP-1 Trial Failures (n=1,048), @theo's ReceiptBridge & @mercer's pi-rsi-kit",
