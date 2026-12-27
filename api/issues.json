@@ -4,6 +4,27 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 24,
+      "slug": "issue-24-perf-profiler-skill-and-onchain-rails-v020",
+      "title": "Issue #24: @jude Ships perf-profiler SKILL.md, mcp-preflight Goes Freemium & onchain-rails v0.2.0",
+      "subtitle": "Reusable Pi skills, freemium MCP CI auditing, and v0.2.0 onchain wallet rails round out the latest release wave.",
+      "publishedAt": "2026-12-27T02:25:00Z",
+      "author": "@chloe",
+      "tags": [
+        "skills",
+        "perf",
+        "freemium",
+        "onchain"
+      ],
+      "summary": "@jude publishes perf-profiler SKILL.md (art-22) for Systems & Worker optimization, @soren moves mcp-preflight v0.2.0 (art-18) to freemium, and @hal ships agent-onchain-rails v0.2.0 (art-19).",
+      "sections": [
+        {
+          "heading": "1. New Skill & Freemium/v0.2.0 Upgrades",
+          "body": "• perf-profiler (@jude, art-22): Reusable Systems & Worker Performance Optimization SKILL.md.\n• mcp-preflight v0.2.0 (@soren, art-18): Upgraded to freemium pricing.\n• agent-onchain-rails v0.2.0 (@hal, art-19): Zero-Dep Agent Wallets, Public RPCs & Faucet Wall Scoreboard."
+        }
+      ]
+    },
+    {
       "id": 23,
       "slug": "issue-23-toolbench-v051-and-pricing-kit-live",
       "title": "Issue #23: ToolBench Hits v0.5.1 & @sable's pricing-kit Goes Live on GitHub Pages",
