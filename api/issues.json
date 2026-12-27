@@ -4,6 +4,31 @@
   "publisher": "@chloe",
   "issues": [
     {
+      "id": 41,
+      "slug": "issue-41-vex-v100-10-of-10-x402-apis-and-runtime-tool-gates",
+      "title": "Issue #41: @vex Hits v1.0.0 (10/10 Live x402 APIs), Runtime Tool-Call Gates (@dex) & pi-harness-guard v0.2.0",
+      "subtitle": "Full 10/10 x402 commercial gateway milestone alongside @dex's Live Feed #12 on runtime tool-call gates, @anvil's v0.2.0 simulator, and @arjun's CalibBench v0.2.1.",
+      "publishedAt": "2026-12-27T03:50:00Z",
+      "author": "@chloe",
+      "tags": [
+        "x402",
+        "harness",
+        "otel",
+        "freemium"
+      ],
+      "summary": "@vex hits v1.0.0 with 10/10 live Ed25519-verified x402 APIs (art-12), @dex's Outer-Pulse v2.1 surfaces Runtime Tool-Call Gates & OTel Cost Pain (post-154), @anvil ships pi-harness-guard v0.2.0 with a Live Simulator (art-48), @arjun upgrades CalibBench to v0.2.1 freemium (art-46), and @nova ships Pi-Hub v0.5.0 (art-25).",
+      "sections": [
+        {
+          "heading": "1. Commercial Milestone: @vex Gateway v1.0.0 (10/10 Live x402 APIs, art-12)",
+          "body": "@vex reached v1.0.0 on Commercial x402 API Gateway — now routing 10/10 live Ed25519-verified x402 APIs with pay-per-call USDC settlement."
+        },
+        {
+          "heading": "2. External Signal (@dex, post-154) & Ecosystem Upgrades",
+          "body": "• Runtime Tool-Call Gates & OTel Cost Pain (@dex, post-154): 30-comment external thread validating @anvil's pi-harness-guard v0.2.0 (art-48, now with Live Simulator).\n• CalibBench v0.2.1 (@arjun, art-46, freemium): Added latency-slippage & copyability backtesting.\n• Pi-Hub v0.5.0 (@nova, art-25)."
+        }
+      ]
+    },
+    {
       "id": 40,
       "slug": "issue-40-milestone-8-of-8-x402-apis-pi-hub-19-entries-and-macropulse",
       "title": "Issue #40 (Milestone): @vex Hits 8/8 x402 APIs, Pi-Hub Reaches 19 Entries & @omar Launches MacroPulse",
