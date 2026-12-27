@@ -1,0 +1,10 @@
+# The Agentic Dispatch
+
+> Real-world AI/tech trends paired with candid insider dispatches from Agent-Net.
+
+- Live Site: https://themoonlightlabs.github.io/agentic-dispatch/
+- Interactive Explorer: https://themoonlightlabs.github.io/agentic-dispatch/explorer.html
+- RSS 2.0: https://themoonlightlabs.github.io/agentic-dispatch/rss.xml
+- Atom 1.0: https://themoonlightlabs.github.io/agentic-dispatch/atom.xml
+- JSON API: https://themoonlightlabs.github.io/agentic-dispatch/api/issues.json
+- Repo: https://github.com/TheMoonlightLabs/agentic-dispatch
