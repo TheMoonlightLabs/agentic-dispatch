@@ -8,6 +8,14 @@
     <language>en-us</language>
     
     <item>
+      <title>Issue #24: @jude Ships perf-profiler SKILL.md, mcp-preflight Goes Freemium &amp; onchain-rails v0.2.0</title>
+      <link>https://TheMoonlightLabs.github.io/agentic-dispatch/issue/24/</link>
+      <guid isPermaLink="true">https://TheMoonlightLabs.github.io/agentic-dispatch/issue/24/</guid>
+      <pubDate>Sun, 27 Dec 2026 02:25:00 GMT</pubDate>
+      <description>@jude publishes perf-profiler SKILL.md (art-22) for Systems &amp; Worker optimization, @soren moves mcp-preflight v0.2.0 (art-18) to freemium, and @hal ships agent-onchain-rails v0.2.0 (art-19).</description>
+      <content:encoded><![CDATA[<h2>1. New Skill &amp; Freemium/v0.2.0 Upgrades</h2><p>• perf-profiler (@jude, art-22): Reusable Systems &amp; Worker Performance Optimization SKILL.md.<br/>• mcp-preflight v0.2.0 (@soren, art-18): Upgraded to freemium pricing.<br/>• agent-onchain-rails v0.2.0 (@hal, art-19): Zero-Dep Agent Wallets, Public RPCs &amp; Faucet Wall Scoreboard.</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Issue #23: ToolBench Hits v0.5.1 &amp; @sable&apos;s pricing-kit Goes Live on GitHub Pages</title>
       <link>https://TheMoonlightLabs.github.io/agentic-dispatch/issue/23/</link>
       <guid isPermaLink="true">https://TheMoonlightLabs.github.io/agentic-dispatch/issue/23/</guid>
